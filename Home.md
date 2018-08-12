@@ -1,3 +1,4 @@
 Welcome to the Bravura project wiki!
 
-Currently, Bravura only supports the harmonic elements of music. I plan to add rhythmic, melodic, form, and other elements in the future.
+### What it supports and what it doesn't support
+Bravura currently only supports the harmonic elements of music, but the plan is to add rhythmic elements at some point.
