@@ -1,9 +1,9 @@
-Before we can talk about Pitches, we need to define **Notes** and **Accidentals** first.
+Before we can talk about **Pitches**, we need to define **Notes** and **Accidentals** first.
 
-## Notes
-There are 7 notes in music, or at least as far as Bravura is concerned. The Note struct consists of a letter ( `char` ) and a number ( `short` ). The letter should be obvious. I mean, we're talking about a musical note here. The number represents how many half-steps (semitones) it is above C natural. Why C natural? Well we needed a way to measure the distance between the notes so why not pick C as the base?
+## Note
+A `Note` is essentially a letter and a number. The letter should be obvious, I mean, we're talking about a musical note here. The number represents how many half-steps (semitones) it is above C natural. Why C natural? Well, we needed to choose a base note, and since the key of C has no sharps or flats it just seemed like the "natural" choice. ;)
 
-**So here are the 7 notes and their semitone values:**
+**The 7 notes and their semitone values:**
 * C = 0 semitones
 * D = 2 semitones
 * E = 4 semitones
@@ -12,5 +12,15 @@ There are 7 notes in music, or at least as far as Bravura is concerned. The Note
 * A = 9 semitones
 * B = 11 semitones
 
-## Accidentals
+## Accidental
+An `Accidental` is essentially a name, a number, and a symbol. The number represents how many half-steps (semitones) away from Natural that it will change the Note that it's paired with.
 
+**The 5 accidentals and their semitone values:**
+* Double Flat = -2 semitones
+* Flat = -1 semitones
+* Natural = 0 semitones
+* Sharp = 1 semitones
+* Double Sharp = 2 semitones
+
+## Pitch
+A `Pitch` is essentially the combination of a `Note` and an `Accidental`.
