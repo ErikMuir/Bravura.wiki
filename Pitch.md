@@ -1,7 +1,7 @@
-Before we can talk about **Pitches**, we need to define **Notes** and **Accidentals** first.
+Before we can talk about **Pitches**, we first need to define **Notes** and **Accidentals**.
 
 ## Note
-A `Note` is essentially a letter and a number. The letter should be obvious, I mean, we're talking about a musical note here. The number represents how many half-steps (semitones) it is above C natural. Why C natural? Well, we needed to choose a base note, and since the key of C has no sharps or flats it just seemed like the "natural" choice. ;)
+A `Note` is essentially a letter and a number. The letter should be obvious, I mean, we're talking about a musical note here. The number represents how many half-steps (semitones) it is above C. Why C? Well, we needed to choose a note as a frame of reference, and since the key of C has no sharps or flats it just seemed like the "natural" choice. ;)
 
 **The 7 notes and their semitone values:**
 * C = 0 semitones
@@ -23,4 +23,6 @@ An `Accidental` is essentially a name, a number, and a symbol. The number repres
 * Double Sharp = 2 semitones
 
 ## Pitch
-A `Pitch` is essentially the combination of a `Note` and an `Accidental`.
+A `Pitch` is essentially the combination of a `Note` and an `Accidental`. 
+
+It, too, has a property called `SemitonesAboveC` which is basically just ```Note.SemitonesAboveC + Accidental.SemitonesAwayFromNatural```. If the result is greater than 11 it just rolls around to the beginning again. So 12 would equal 0, 13 would equal 1, and so on.
