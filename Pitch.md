@@ -25,4 +25,4 @@ An `Accidental` is essentially a name, a number, and a symbol. The number repres
 ## Pitch
 A `Pitch` is essentially the combination of a `Note` and an `Accidental`. 
 
-It, too, has a property called `SemitonesAboveC` which is basically just ```Note.SemitonesAboveC + Accidental.SemitonesAwayFromNatural```. If the result is greater than 11 it just rolls around to the beginning again. So 12 would equal 0, 13 would equal 1, and so on.
+It, too, has a property called `SemitonesAboveC` which is basically just ```Note.SemitonesAboveC + Accidental.SemitonesAwayFromNatural```. If the result is greater than 11 it just rolls around to the beginning again. So 12 would become 0, 13 would become 1, and so on.
