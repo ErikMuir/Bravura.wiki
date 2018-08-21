@@ -6,4 +6,5 @@ Bravura currently only supports the harmonic elements of music, but the plan is 
 * [Note](https://github.com/ErikMuir/Bravura/wiki/Note)
 * [Accidental](https://github.com/ErikMuir/Bravura/wiki/Accidental)
 * [Pitch](https://github.com/ErikMuir/Bravura/wiki/Pitch)
+* [Interval](https://github.com/ErikMuir/Bravura/wiki/Interval)
 * More to come!
