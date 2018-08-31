@@ -12,12 +12,12 @@ The `Accidental` and `NoteIndex` properties work together in tandem to different
 **Augmented Fifth** 
 ```
 Semitones = 8,
-Accidental = Theory.Sharp,
+Accidental = Sharp,
 NoteIndex = 5,
 ``` 
 **Minor Sixth**
 ```
 Semitones = 8,
-Accidental = Theory.Flat,
+Accidental = Flat,
 NoteIndex = 6,
 ```
