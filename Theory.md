@@ -16,7 +16,7 @@ These are `public` classes with `public` constructors, which means you *can* ins
 * Chord
 
 ## Properties
-All of these properties are `static` and `readonly` and available for your enjoyment!
+All of these properties are `public static readonly` and available for your enjoyment!
 
 **Notes**
 ```
