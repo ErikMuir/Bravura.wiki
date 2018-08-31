@@ -9,7 +9,7 @@ These are `public` classes with `internal` constructors, which means you *cannot
 * Key
 
 ## Public Types
-These are `public` classes with `public` constructors, which means you *can* instantiate new instances of them. Although, you'll probably find most chord qualities and modes have already been provided as `static` and `readonly` properties. Chords and scales are all you, baby!
+These are `public` classes with `public` constructors, which means you *can* instantiate new instances of them. Although, you'll probably find most chord qualities and modes have already been provided as `static readonly` properties. Chords and scales are all you, baby!
 * Mode
 * Scale
 * ChordQuality
