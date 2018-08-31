@@ -18,7 +18,7 @@ These are `public` classes with `public` constructors, which means you *can* ins
 ## Properties
 All of these properties are `public static readonly` and available for your enjoyment!
 
-**Notes**
+### Notes
 ```
 Theory.C
 Theory.D
@@ -29,7 +29,7 @@ Theory.A
 Theory.B
 Theory.Notes (collection)
 ```
-**Accidentals**
+### Accidentals
 ```
 Theory.DoubleFlat
 Theory.Flat
@@ -38,7 +38,7 @@ Theory.Sharp
 Theory.DoubleSharp
 Theory.Accidentals (collection)
 ```
-**Pitches**
+### Pitches
 ```
 Theory.CDoubleFlat
 Theory.DDoubleFlat
@@ -86,7 +86,7 @@ Theory.SignatureSharps (collection)
 Theory.SignatureAccidentals (collection)
 Theory.Accidentals (collection)
 ```
-**Intervals**
+### Intervals
 ```
 Theory.PerfectUnison
 Theory.PerfectUnison
@@ -118,7 +118,7 @@ Theory.DiminishedOctave
 Theory.PerfectOctave
 Theory.Intervals (collection)
 ```
-**Keys**
+### Keys
 ```
 Theory.CFlatMajor
 Theory.CMajor
@@ -154,7 +154,7 @@ Theory.BMinor
 Theory.MinorKeys (collection)
 Theory.Keys (collection)
 ```
-**Modes**
+### Modes
 ```
 Theory.Major
 Theory.NaturalMinor
@@ -171,7 +171,7 @@ Theory.Aeolian
 Theory.Locrian
 Theory.Modes (collection)
 ```
-**Chord Qualities**
+### Chord Qualities
 ```
 Theory.Sus2
 Theory.Dim
