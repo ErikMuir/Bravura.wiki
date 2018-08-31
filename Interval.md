@@ -7,7 +7,17 @@ An interval is a measure of the distance between two pitches. In Bravura, an `In
 
 The `Semitones` property is the most important part of an interval. 
 
-The `Accidental` and `NoteIndex` properties work together in tandem to differentiate multiple intervals that may have the same `Semitones` value. For example, the Augmented Fifth and Minor Sixth intervals both have `Semitones = 8`, but the Augmented Fifth would have 
-`Accidental = Theory.Sharp, NoteIndex = 5` 
-and the Minor Sixth would have 
-`Accidental = Theory.Flat, NoteIndex = 6`.
+The `Accidental` and `NoteIndex` properties work together in tandem to differentiate multiple intervals that may have the same `Semitones` value. For example, consider the Augmented Fifth and Minor Sixth intervals. They both have a distance of 8 semitones, but see how their `Accidental` and `NoteIndex` values set them apart:
+
+**Augmented Fifth** 
+```
+Semitones = 8,
+Accidental = Theory.Sharp,
+NoteIndex = 5,
+``` 
+**Minor Sixth**
+```
+Semitones = 8,
+Accidental = Theory.Flat,
+NoteIndex = 6,
+```
