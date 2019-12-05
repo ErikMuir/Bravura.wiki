@@ -1,3 +1,5 @@
+*** ***This documentation is no longer accurate. It will be updated soon.*** ***
+
 `Tonality` is the static class that comprises everything Bravura has to offer. 
 
 ## Internal Types
